@@ -2,9 +2,12 @@
 
 ## Structure
 - index.html: live site source
-- mockup-*.html: design variants, not deployed
-- prototype-index.html: staging for ideas before merging into index.html
-- resume.md: resume source text
+- index.md: Markdown version of the homepage for `Accept: text/markdown`
+- llms.txt: agent-readable summary
+- sitemap.xml: public URLs
+- Karl_Gourgue_Resume.pdf: resume
+- og-image.png: social card
+- middleware.js: Markdown content negotiation on Vercel
 - docs/: specs, learnings, patterns, roadmap
 
 ## Scripts
@@ -15,3 +18,4 @@
 - CSS: inline in `index.html`, CSS variables at top
 - JS: minimal, vanilla
 - Keep files under ~500 LOC
+- Do not put Karl's email or phone in `llms.txt`, JSON-LD, or Markdown responses

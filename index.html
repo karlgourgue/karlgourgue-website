@@ -3,8 +3,35 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Karl Gourgue</title>
-    <meta name="description" content="AI Solutions Architect at Opus and Director at NY7s. Background in SaaS sales, analytics, and GTM strategy.">
+    <title>Karl Gourgue — AI Solutions Architect</title>
+    <meta name="description" content="AI Solutions Architect at Opus Training and Director of the New York Rugby Sevens. Enterprise sales, AI systems, and custom customer solutions.">
+    <link rel="canonical" href="https://karlgourgue.com/">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Karl Gourgue — AI Solutions Architect">
+    <meta property="og:description" content="AI Solutions Architect at Opus Training and Director of the New York Rugby Sevens. Enterprise sales, AI systems, and custom customer solutions.">
+    <meta property="og:url" content="https://karlgourgue.com/">
+    <meta property="og:image" content="https://karlgourgue.com/og-image.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Karl Gourgue",
+      "jobTitle": "AI Solutions Architect",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Opus Training"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "NYU Stern"
+      },
+      "url": "https://karlgourgue.com",
+      "sameAs": [
+        "https://linkedin.com/in/karlgourgue",
+        "https://github.com/karlgourgue"
+      ]
+    }
+    </script>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Playfair+Display:wght@400;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
     <style>
         * {
@@ -47,6 +74,16 @@
             margin-bottom: 24px;
         }
 
+        .header-links,
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 8px 10px;
+        }
+
+        .header-links a,
         .email-link {
             display: inline-block;
             color: #1a1a1a;
@@ -56,8 +93,14 @@
             transition: opacity 0.2s;
         }
 
+        .header-links a:hover,
         .email-link:hover {
             opacity: 0.6;
+        }
+
+        .header-links span,
+        .footer-links span {
+            color: #888;
         }
 
         /* About */
@@ -174,6 +217,10 @@
                 font-size: 2.25rem;
             }
 
+            .header-links {
+                font-size: 0.9rem;
+            }
+
             .about, .projects {
                 padding: 60px 0;
             }
@@ -185,15 +232,19 @@
         <header>
             <h1>Karl Gourgue</h1>
             <p class="tagline">AI Solutions Architect @ Opus // Director at NY7s — New York</p>
-            <a href="mailto:karl@karlgourgue.com" class="email-link">karl@karlgourgue.com</a>
+            <p class="header-links">
+                <a href="mailto:karl@karlgourgue.com" class="email-link">karl@karlgourgue.com</a>
+                <span>·</span>
+                <a href="https://linkedin.com/in/karlgourgue" target="_blank">LinkedIn</a>
+                <span>·</span>
+                <a href="/Karl_Gourgue_Resume.pdf">Resume</a>
+            </p>
         </header>
 
         <section class="about">
             <h2 class="section-title">Quick Brief</h2>
-            <p>Enterprise sales and side quests. Somewhat non-technical, somewhat technical. I joined <span class="inline-code">Opus</span> Training as an Account Executive and, in just over two years, moved through Enterprise Solutions Consultant and AI Solutions Architect to Forward Deployed Operator. I own enterprise technical evaluations, build AI-powered migration and GTM systems, and prototype custom customer solutions and integrations.</p>
-            <p>I studied Data Science during my undergrad years at <span class="inline-code">NYU Stern</span>. During those years I had a few cool experiences - working as a sales intern for a prison tech company in the UAE, working as a PM intern for a smartphone manufacturer in Shenzhen, and picking up rugby during my semester in <span class="inline-code">HEC Paris</span>.</p>
-            <p>I started my career doing a mix of Product and Project management in the Custom Software Development practice at <span class="inline-code">Capgemini</span> before heading to <span class="inline-code">Google</span> to sell ads to Media & Entertainment brands for a few years. From there I pivoted to SaaS, taking sales and partnerships roles at <span class="inline-code">Wunderkind</span> and <span class="inline-code">Opentable</span> before landing at <span class="inline-code">Opus</span>.</p>
-            <p>Outside of work I do my very best to get injured, playing rugby with <span class="inline-code">New York Rugby Club</span> (and running the largest single-day rugby tournament in the US), getting back into boxing, and training for my first half marathon.</p>
+            <p>I work at <span class="inline-code">Opus</span> Training, where enterprise sales and hands-on AI systems work sit together. I joined as an Account Executive and, in just over two years, moved through Enterprise Solutions Consultant and AI Solutions Architect to Forward Deployed Operator. I own enterprise technical evaluations, build AI-powered migration and GTM systems, and prototype custom customer solutions and integrations.</p>
+            <p>I studied Computing and Data Science at <span class="inline-code">NYU Stern</span>, started in custom software delivery at <span class="inline-code">Capgemini</span>, and moved to Large Customer Sales at <span class="inline-code">Google</span>. From there I held enterprise sales and partnerships roles at <span class="inline-code">Wunderkind</span> and <span class="inline-code">OpenTable</span> before joining <span class="inline-code">Opus</span>. Outside of work I play rugby with <span class="inline-code">New York Rugby Club</span>, direct the New York Rugby Sevens, and box.</p>
             <p class="experience-list">
                 <span>NYU Stern</span> → <span>Capgemini</span> → <span>Google</span> → <span>Wunderkind</span> → <span>OpenTable</span> → <span>Opus</span>
             </p>
@@ -203,29 +254,33 @@
             <h2 class="section-title">Projects</h2>
 
             <div class="project">
-                <h3>Sevens Directory</h3>
-                <p class="project-tech">Astro, Python, SQLite</p>
-                <p>Rugby tournaments are fun but discovery is entirely word of mouth. I wanted to fix that. I built a pipeline that crawls dozens of platforms, extracts dates, divisions, and fees, and normalizes them into a canonical dataset. The hard part was handling messy, ambiguous data and deduping the same event across sources without losing evidence. I added domain-specific adapters, rate limits, and change detection so the directory stays accurate as pages update.</p>
-                <a href="https://sevens.directory" target="_blank" class="project-link">Visit sevens.directory</a>
+                <h3>Enterprise Migration Agent</h3>
+                <p class="project-tech">Opus Training — AI Agents, Data Pipelines</p>
+                <p>Enterprise customers often arrived with years of training content that had to be mapped, cleaned, and loaded by hand. That work used to take about six weeks. I designed and built an AI-powered migration agent that handles the extraction, structuring, and review, and the same migration now takes about three hours.</p>
             </div>
 
             <div class="project">
-                <h3>FFL Trade Analyzer</h3>
-                <p class="project-tech">React, Vite, D3</p>
-                <p>Our fantasy league does 50+ trades a year. Every one turns into an argument about who got fleeced, but nobody could prove anything. I built a dashboard that calculates actual points scored after each trade and grades them by percentile. We have receipts now. The "Most Fleeced" leaderboard is a running joke nobody wants to top.</p>
-                <a href="https://tradeanalysis.karlgourgue.com" target="_blank" class="project-link">Visit tradeanalysis.karlgourgue.com</a>
+                <h3>AI GTM &amp; Enrichment Systems</h3>
+                <p class="project-tech">Opus Training — Automation, RevOps, LLMs</p>
+                <p>I built internal systems for account enrichment, scoring, outbound personalization, and custom demo setup. The work helped generate more than $10 million in enterprise pipeline and made enterprise Opus's largest revenue channel within 12 months.</p>
             </div>
 
             <div class="project">
-                <h3>NY7s Website</h3>
-                <p class="project-tech">Next.js, Tailwind, Supabase</p>
+                <h3>New York Rugby Sevens Platform</h3>
+                <p class="project-tech">Next.js, Tailwind, Supabase, Stripe</p>
                 <p>The New York Rugby Sevens is 67 years old. Until recently, registration was spreadsheets and email. I rebuilt the site with online signup, Stripe payments, and an admin dashboard that shows registrations and revenue live. What used to take hours now takes minutes. Bonus - we added some very cool ways to celebrate our history as the nation's oldest tournament.</p>
                 <a href="https://www.newyorkrugby7s.com" target="_blank" class="project-link">Visit newyorkrugby7s.com</a>
             </div>
         </section>
 
         <footer>
-            <p><a href="mailto:karl@karlgourgue.com">karl@karlgourgue.com</a> · <a href="https://linkedin.com/in/karlgourgue" target="_blank">LinkedIn</a></p>
+            <p class="footer-links">
+                <a href="mailto:karl@karlgourgue.com">karl@karlgourgue.com</a>
+                <span>·</span>
+                <a href="https://linkedin.com/in/karlgourgue" target="_blank">LinkedIn</a>
+                <span>·</span>
+                <a href="/Karl_Gourgue_Resume.pdf">Resume</a>
+            </p>
             <p style="margin-top: 16px;">&copy; 2027 Karl Gourgue</p>
         </footer>
     </div>

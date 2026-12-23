@@ -1,0 +1,39 @@
+# Karl Gourgue
+
+AI Solutions Architect at Opus Training and Director of the New York Rugby Sevens. Based in New York.
+
+Site: https://karlgourgue.com
+LinkedIn: https://linkedin.com/in/karlgourgue
+Resume: https://karlgourgue.com/Karl_Gourgue_Resume.pdf
+
+## Role
+
+Karl works at Opus Training, where enterprise sales and hands-on AI systems work sit together. He joined as an Account Executive and, in just over two years, moved through Enterprise Solutions Consultant and AI Solutions Architect to Forward Deployed Operator.
+
+He owns enterprise technical evaluations, builds AI-powered migration and GTM systems, and prototypes custom customer solutions and integrations.
+
+## Background
+
+He studied Computing and Data Science at NYU Stern, started in custom software delivery at Capgemini, and moved to Large Customer Sales at Google. After that he held enterprise sales and partnerships roles at Wunderkind and OpenTable before joining Opus.
+
+Outside of work he plays rugby with New York Rugby Club, directs the New York Rugby Sevens, and boxes.
+
+## Selected work
+
+### Enterprise Migration Agent
+Opus Training. Designed and built an AI-powered migration agent that reduced complex enterprise customer data migrations from about six weeks to about three hours.
+
+### AI GTM and Enrichment Systems
+Opus Training. Built internal AI systems for account enrichment, scoring, outbound personalization, and custom demo setup. The work helped generate more than $10 million in enterprise pipeline and made enterprise Opus's largest revenue channel within 12 months.
+
+### New York Rugby Sevens Platform
+Live at https://www.newyorkrugby7s.com. Rebuilt the tournament site with online signup, Stripe payments, and an admin dashboard for registrations and revenue.
+
+## When to reach out
+
+Reach out on LinkedIn or through https://karlgourgue.com if you want to talk about:
+
+- Enterprise AI solutions, technical evaluations, or customer migrations
+- Internal GTM systems, enrichment, scoring, or demo workflows
+- Custom customer solutions and integrations
+- The New York Rugby Sevens
